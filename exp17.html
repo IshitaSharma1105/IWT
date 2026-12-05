@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Animations</title>
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+            background: #f2f2f2;
+        }
+
+        h1 {
+            color: darkblue;
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 30px;
+            margin: 40px;
+        }
+
+        .card {
+            width: 200px;
+            padding: 20px;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px #aaa;
+            transition: transform 0.5s, background 0.5s;
+        }
+
+        .card:hover {
+            transform: scale(1.1) rotate(5deg);
+            background: lightblue;
+        }
+
+        button {
+            padding: 12px 25px;
+            background: blue;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            transition: background 0.5s, transform 0.5s;
+        }
+
+        button:hover {
+            background: green;
+            transform: translateY(-5px);
+        }
+
+        .animated-box {
+            width: 100px;
+            height: 100px;
+            background: orange;
+            margin: 30px auto;
+            animation: move 3s infinite alternate;
+        }
+
+        @keyframes move {
+            from {
+                transform: translateX(-100px) rotate(0deg);
+            }
+            to {
+                transform: translateX(100px) rotate(180deg);
+            }
+        }
+
+        img {
+            width: 150px;
+            transition: transform 0.5s;
+        }
+
+        img:hover {
+            transform: scale(1.2);
+        }
+    </style>
+</head>
+<body>
+
+    <h1>CSS Transforms and Animations</h1>
+
+    <div class="container">
+        <div class="card">
+            <h2>Card 1</h2>
+            <p>Hover over this card.</p>
+        </div>
+
+        <div class="card">
+            <h2>Card 2</h2>
+            <p>CSS transition effect.</p>
+        </div>
+    </div>
+
+    <button>Click Me</button>
+
+    <h2>Keyframe Animation</h2>
+    <div class="animated-box"></div>
+
+    <h2>Image Transform</h2>
+    <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=500"
+         alt="Nature">
+
+</body>
+</html>

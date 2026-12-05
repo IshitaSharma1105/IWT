@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pseudo-classes and Pseudo-elements - Ishita</title>
+<style>
+body { font-family: Arial, sans-serif; background: #f5f7fb; max-width: 700px; margin: 20px auto; padding: 0 15px; color: #333; }
+h1 { color: #1a3c8f; }
+ 
+a:link    { color: #1a3c8f; }
+a:visited { color: purple; }
+a:hover   { color: #fff; background: #1a3c8f; padding: 2px 6px; border-radius: 4px; }
+a:active  { color: red; }
+ 
+li:first-child { font-weight: bold; color: #c0392b; }
+li:last-child  { font-style: italic; }
+tr:nth-child(even) { background: #e8eefc; }
+tr:nth-child(odd)  { background: #ffffff; }
+input:focus { outline: none; border: 2px solid #27ae60; background: #eafaf1; }
+input:required { border-left: 5px solid #c0392b; }
+button:hover { background: #0b5; transform: scale(1.05); }
+button:disabled { background: #aaa; cursor: not-allowed; }
+p:not(.plain):hover { background: #fff3cd; }
+ 
+p.drop::first-letter { font-size: 2.6em; font-weight: bold; color: #1a3c8f; float: left; line-height: 1; margin-right: 6px; }
+p.drop::first-line   { text-transform: uppercase; letter-spacing: 1px; }
+::selection { background: #f1c40f; color: #000; }
+input::placeholder { color: #999; font-style: italic; }
+ 
+blockquote { margin: 15px 0; padding: 10px 20px; background: #fff; border-left: 4px solid #1a3c8f; position: relative; }
+blockquote::before { content: "\201C"; font-size: 40px; color: #1a3c8f; vertical-align: -12px; margin-right: 5px; }
+blockquote::after  { content: "\201D"; font-size: 40px; color: #1a3c8f; vertical-align: -12px; margin-left: 5px; }
+a[target="_blank"]::after { content: " \2197"; font-size: 0.8em; }       /* external link icon */
+.required-label::after { content: " *"; color: red; }                      /* required star */
+.badge::before { content: "NEW"; background: #e74c3c; color: #fff; font-size: 11px; padding: 2px 6px; border-radius: 3px; margin-right: 8px; }
+.divider::after { content: ""; display: block; height: 3px; width: 80px; background: #1a3c8f; margin-top: 6px; } /* decorative line */
+table { width: 100%; border-collapse: collapse; margin: 10px 0; } td, th { padding: 8px; border: 1px solid #ccd; text-align: left; }
+button { padding: 8px 16px; border: none; background: #1a3c8f; color: #fff; border-radius: 4px; transition: .3s; }
+input { padding: 6px; border: 2px solid #99a; border-radius: 4px; }
+</style>
+</head>
+<body>
+<h1 class="divider">Pseudo Demo by Ishita</h1>
+<p class="drop">Pseudo-classes style an element in a special state, while pseudo-elements style a part of an element. Select this text to see the ::selection colour.</p>
+<h3 class="badge">Course Topics</h3>
+<ul><li>HTML5</li><li>CSS3</li><li>Bootstrap</li><li>GitHub Pages</li></ul>
+<p class="plain"><a href="#home">Internal link</a> | <a href="https://github.com" target="_blank">External link</a></p>
+<blockquote>Design is not just what it looks like. Design is how it works.</blockquote>
+<table><tr><th>Subject</th><th>Marks</th></tr><tr><td>IWT</td><td>92</td></tr><tr><td>DBMS</td><td>88</td></tr><tr><td>OS</td><td>90</td></tr></table>
+<form>
+  <p class="plain"><label class="required-label">Name </label><input type="text" placeholder="Enter your name" required></p>
+  <button type="button">Submit</button> <button type="button" disabled>Disabled</button>
+</form>
+</body>
+</html>

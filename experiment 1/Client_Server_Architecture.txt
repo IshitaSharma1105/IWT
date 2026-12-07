@@ -1,0 +1,48 @@
+Experiment No. 1. Client–Server Architecture
+Aim: Explain client server architecture and observe http requests and responds using browser developer tool.
+Program / Theory:
+Client-server architecture is a type of network system in which a client sends a request to a server. The server processes the request and returns the required information to the client. For example, when we open a website, the browser requests data from the website's server.
+Components of Client-Server Architecture:
+1.	Client: An application that requests information, such as a web browser.
+2.	Server: A system that receives requests and sends responses.
+3.	Network: Connects the client and server.
+4.	Protocol: Defines communication rules, such as HTTP and HTTPS.
+5.	Database: Stores data required by the server.
+Working of Client-Server Architecture:
+1.	The user enters a website URL in the browser.
+2.	The browser sends a request to the server.
+3.	The server receives and processes the request.
+4.	The server fetches the required data.
+5.	The server sends a response to the browser.
+6.	The browser displays the requested webpage.
+Types of Client-Server Architecture:
+•	Two-tier architecture: The client directly communicates with the server.
+•	Three-tier architecture: It contains the presentation, application, and database layers.
+•	N-tier architecture: It uses multiple layers to manage complex applications.
+Disadvantages:
+•	Server failure may stop the service.
+•	Network problems can interrupt communication.
+•	Too many requests may slow down the server.
+Real-Life Examples:
+Online shopping websites, banking applications, email services, social media platforms, and college portals.
+HTTP Requests and Responses:
+An HTTP request is a message sent by the browser to ask the server for a resource. An HTTP response is the reply sent by the server, containing the requested data or an error message.
+Observations:
+Field	Example	Meaning
+Request Method	GET	Requests a resource
+Request URL	https://example.com/
+Address of the resource
+Status Code	200 OK	Request was successful
+Content-Type	text/html	Response contains HTML
+Response Body	HTML content	Data returned by the server
+Common HTTP Status Codes:
+•	200 OK: The request was successful.
+•	301 Moved Permanently: The resource has moved to another URL.
+•	404 Not Found: The requested resource could not be found.
+•	500 Internal Server Error: An error occurred on the server.
+Output:
+The Network tab of browser Developer Tools displays HTTP requests, URLs, methods, status codes, and response details.
+Result:
+Client-server architecture was studied, and HTTP requests and responses were observed using browser Developer Tools.
+Conclusion:
+Browser Developer Tools help us understand how the browser communicates with a server and help identify website loading errors. 

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Service Cards - Ishita</title>
+<style>
+
+*, *::before, *::after { box-sizing: border-box; }
+body { font-family: Arial, sans-serif; background: #f0f2f5; margin: 0; padding: 20px; }
+h1, h2 { text-align: center; color: #1a3c8f; }
+.container { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; }
+ 
+.card {
+  width: 260px;              
+  min-height: 280px;         
+  margin: 10px;             
+  padding: 20px;            
+  border: 2px solid #1a3c8f; 
+  border-radius: 10px;
+  background-color: #ffffff; 
+  box-shadow: 0 4px 10px rgba(0,0,0,.15);
+}
+.card .banner { height: 90px; margin: -20px -20px 15px; border-radius: 8px 8px 0 0;
+  background: linear-gradient(135deg, #1a3c8f, #4aa3ff); }
+.card h3 { margin: 0 0 8px; }
+.card p  { margin: 0 0 15px; color: #555; }
+.card .price { font-weight: bold; color: #0a7d3b; }
+.card button { padding: 8px 16px; border: none; background: #1a3c8f; color: #fff; border-radius: 5px; }
+ 
+/* box-sizing demo */
+.demo { width: 250px; padding: 20px; border: 8px solid #e67e22; background: #fde3c8; margin: 10px; text-align: center; }
+.cb { box-sizing: content-box; }  /* total = 250+40+16 = 306px */
+.bb { box-sizing: border-box; }   /* total = 250px */
+</style>
+</head>
+<body>
+<h1>Service Cards - Ishita</h1>
+<div class="container">
+  <div class="card"><div class="banner"></div><h3>Web Design</h3><p>Responsive websites using HTML5 and CSS3.</p><p class="price">Rs. 4,999</p><button>Order Now</button></div>
+  <div class="card"><div class="banner"></div><h3>Bootstrap Apps</h3><p>Mobile-first portals with Bootstrap 5.</p><p class="price">Rs. 6,499</p><button>Order Now</button></div>
+  <div class="card"><div class="banner"></div><h3>Web Hosting</h3><p>Static site deployment on GitHub Pages.</p><p class="price">Rs. 999</p><button>Order Now</button></div>
+</div>
+ 
+<h2>box-sizing: content-box vs border-box</h2>
+<div class="container">
+  <div class="demo cb">content-box<br>width 250px + padding + border = 306px</div>
+  <div class="demo bb">border-box<br>width 250px in total</div>
+</div>
+</body>
+</html>
